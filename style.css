@@ -646,3 +646,20 @@ footer {
   .memoji-container { width: 80%; max-width: 320px }
   .bts-card { width: 100% }
 }
+.btn-projet {
+    display: inline-block;
+    padding: 12px 20px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #ff4d4d, #d60000);
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-projet:hover {
+    background: linear-gradient(135deg, #ff6666, #ff1a1a);
+    transform: scale(1.05);
+}
