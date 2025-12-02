@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    background: #0d0d0d;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+}
+
+#gameCanvas {
+    background: #1a1a1a;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 25px #000;
+}
+
+#replayBtn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 22px;
+    background: #d62828;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #000;
+    transition: 0.2s;
+}
+
+#replayBtn:hover {
+    background: #b71c1c;
+    transform: scale(1.07);
+}
