@@ -1,179 +1,198 @@
-<!-- VERSION OPTIMISÉE POUR PARTIEL – NIVEAU 4 (MAÎTRISÉ) -->
-<!-- Basée uniquement sur les expériences et projets réellement réalisés -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio – BTS SIO</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
 
-<!-- 🔴 NOTE POUR L’ORAL : chaque section correspond directement à un indicateur du barème -->
+<body>
 
-<section id="projet-pro" class="objectifs-section">
-  <h2>Projet professionnel</h2>
+<div id="progress-bar"></div>
+<canvas id="matrix-overlay"></canvas>
 
-  <p>
-    Mon projet professionnel s’oriente vers le domaine de la <strong>cybersécurité</strong>,
-    avec pour objectif de devenir à court ou moyen terme <strong>technicien cybersécurité</strong>
-    ou <strong>analyste SOC niveau 1</strong>.
-  </p>
-
-  <p>
-    Cet intérêt s’est construit progressivement au cours de mon <strong>BTS SIO</strong>,
-    notamment grâce aux enseignements liés aux <strong>réseaux</strong>, aux <strong>systèmes</strong>
-    et à la <strong>sécurisation des environnements informatiques</strong>.
-    La découverte de Linux (Debian), de l’administration système et des bases de la sécurité
-    réseau a été un élément déclencheur dans mon orientation.
-  </p>
-
-  <p>
-    Mes expériences en stage m’ont permis de comprendre l’importance de la
-    <strong>fiabilité</strong>, de la <strong>rigueur</strong> et de la <strong>sécurisation</strong>
-    des systèmes informatiques dans un contexte professionnel.
-  </p>
-
-  <p>
-    À court terme, je souhaite poursuivre mon parcours en <strong>alternance</strong>
-    afin de renforcer mes compétences techniques en cybersécurité et en administration système.
-    À moyen terme, mon objectif est d’intégrer une <strong>Licence informatique spécialisée en cybersécurité</strong>
-    et d’obtenir des certifications reconnues (Sec+, CCNA).
-  </p>
-</section>
-
-
-<section id="projets" class="lab-section">
-  <h2>Projets technologiques</h2>
-
-  <!-- PROJET 1 -->
-  <div class="bts-card">
-    <h3>Portfolio personnel</h3>
-
-    <div class="description-bts">
-      <strong>Contexte :</strong>
-      Projet personnel réalisé dans le cadre du BTS SIO afin de disposer d’un support
-      professionnel pour les candidatures et les oraux.
-    </div>
-
-    <div class="description-bts">
-      <strong>Objectif :</strong>
-      Concevoir un site web moderne permettant de présenter mon parcours,
-      mes compétences, mes projets et mon projet professionnel.
-    </div>
-
-    <div class="description-bts">
-      <strong>Rôle et réalisations :</strong>
-      J’ai conçu l’intégralité du site : structure HTML, mise en forme CSS,
-      animations JavaScript, organisation des sections et responsive design.
-    </div>
-
-    <div class="description-bts">
-      <strong>Technologies utilisées :</strong>
-      HTML, CSS, JavaScript.
-    </div>
-
-    <div class="debouches-bts">
-      <strong>Compétences développées :</strong>
-      développement web, structuration de contenu professionnel,
-      autonomie, organisation de projet.
-    </div>
+<header>
+  <div class="header-inner">
+    <div class="logo glitch-logo">Portfolio BTS SIO</div>
+    <nav class="nav">
+      <a href="#profil">Profil</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#projets">Projets</a>
+      <a href="#projet-pro">Projet pro</a>
+      <a href="#veille">Veille</a>
+    </nav>
   </div>
+</header>
 
-  <!-- PROJET 2 -->
-  <div class="bts-card">
-    <h3>Mini-jeu JavaScript</h3>
+<main>
 
-    <div class="description-bts">
-      <strong>Contexte :</strong>
-      Projet personnel réalisé pour approfondir mes compétences en JavaScript
-      et en logique de programmation.
-    </div>
-
-    <div class="description-bts">
-      <strong>Objectif :</strong>
-      Développer un mini-jeu interactif jouable directement dans le navigateur.
-    </div>
-
-    <div class="description-bts">
-      <strong>Rôle et réalisations :</strong>
-      Développement de la logique du jeu, gestion des événements utilisateurs
-      et affichage dynamique.
-    </div>
-
-    <div class="description-bts">
-      <strong>Technologies utilisées :</strong>
-      HTML, CSS, JavaScript.
-    </div>
-
-    <div class="debouches-bts">
-      <strong>Compétences développées :</strong>
-      algorithmique, JavaScript, résolution de problèmes,
-      compréhension des interactions utilisateur.
-    </div>
-  </div>
-
-  <!-- PROJET 3 -->
-  <div class="bts-card">
-    <h3>Travaux pratiques réseaux & systèmes</h3>
-
-    <div class="description-bts">
-      <strong>Contexte :</strong>
-      Travaux pratiques réalisés en BTS SIO dans le cadre des modules réseaux et systèmes.
-    </div>
-
-    <div class="description-bts">
-      <strong>Objectif :</strong>
-      Comprendre le fonctionnement des réseaux, des systèmes Linux
-      et des bases de la sécurité informatique.
-    </div>
-
-    <div class="description-bts">
-      <strong>Rôle et réalisations :</strong>
-      Configuration de postes, initiation à Linux (Debian),
-      organisation d’arborescences, manipulation réseau de base.
-    </div>
-
-    <div class="description-bts">
-      <strong>Technologies utilisées :</strong>
-      Linux (Debian), réseaux, outils systèmes.
-    </div>
-
-    <div class="debouches-bts">
-      <strong>Compétences développées :</strong>
-      administration système, logique réseau,
-      rigueur technique, compréhension des enjeux de sécurité.
-    </div>
-  </div>
-</section>
-
-
-<section id="veille" class="certifs-section">
-  <h2>Veille technologique</h2>
-
-  <div class="certifs-grid">
-
-    <div class="certif-card">
-      <h3>ANSSI / SecNumAcadémie</h3>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1 id="typed-name">Kaili'i Lucchini-Pierry</h1>
+      <h2>BTS SIO – Solutions informatiques</h2>
       <p>
-        <strong>Type :</strong> Plateforme institutionnelle de cybersécurité<br>
-        <strong>Public :</strong> Étudiants et professionnels IT<br>
-        <strong>Utilité :</strong> Comprendre les bases de la cybersécurité,
-        les bonnes pratiques et les enjeux actuels.
+        Étudiant en BTS SIO, passionné par l’informatique,
+        le développement web et la cybersécurité.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROFIL -->
+  <section id="profil" class="profil-section">
+    <h2>Profil</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Développement</h3>
+        <p>HTML, CSS, JavaScript</p>
+      </div>
+      <div class="card">
+        <h3>Réseaux</h3>
+        <p>Bases réseau, Linux</p>
+      </div>
+      <div class="card">
+        <h3>Qualités</h3>
+        <p>Autonomie, rigueur, motivation</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARCOURS -->
+  <section id="parcours" class="timeline-section">
+    <h2>Parcours & expériences</h2>
+
+    <div class="timeline-container">
+
+      <div class="timeline-item">
+        <div class="timeline-date"><span>2024 – 2025</span></div>
+        <div class="timeline-icon">🎓</div>
+        <div class="timeline-content">
+          <h3>BTS SIO</h3>
+          <h4>Lycée Saint-Bénigne</h4>
+          <ul class="timeline-desc">
+            <li>Réseaux et systèmes</li>
+            <li>Développement web</li>
+            <li>Initiation cybersécurité</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date"><span>2024</span></div>
+        <div class="timeline-icon">🧑‍💻</div>
+        <div class="timeline-content">
+          <h3>Stage informatique</h3>
+          <h4>Entreprise (support technique)</h4>
+          <ul class="timeline-desc">
+            <li>Aide aux utilisateurs</li>
+            <li>Maintenance de postes</li>
+            <li>Découverte du milieu pro</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date"><span>2024</span></div>
+        <div class="timeline-icon">🍔</div>
+        <div class="timeline-content">
+          <h3>Employé polyvalent</h3>
+          <h4>McDonald's</h4>
+          <ul class="timeline-desc">
+            <li>Travail en équipe</li>
+            <li>Respect des consignes</li>
+            <li>Gestion du stress</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projets" class="lab-section">
+    <h2>Projets technologiques</h2>
+
+    <div class="bts-card">
+      <h3>Portfolio personnel</h3>
+      <p class="description-bts">
+        <strong>Contexte :</strong> projet personnel pour les oraux et candidatures.
+      </p>
+      <p class="description-bts">
+        <strong>Objectif :</strong> présenter mon parcours et mes compétences.
+      </p>
+      <p class="description-bts">
+        <strong>Rôle :</strong> conception complète du site.
+      </p>
+      <p class="debouches-bts">
+        Compétences : HTML, CSS, JavaScript, autonomie
       </p>
     </div>
 
-    <div class="certif-card">
-      <h3>ZATAZ</h3>
-      <p>
-        <strong>Type :</strong> Site d’actualité cybersécurité<br>
-        <strong>Public :</strong> Professionnels et passionnés IT<br>
-        <strong>Utilité :</strong> Suivre l’actualité des failles,
-        attaques et incidents de sécurité.
+    <div class="bts-card">
+      <h3>Mini-jeu JavaScript</h3>
+      <p class="description-bts">
+        <strong>Objectif :</strong> apprendre la logique JS.
+      </p>
+      <p class="description-bts">
+        <strong>Réalisation :</strong> événements, conditions, affichage dynamique.
+      </p>
+      <p class="debouches-bts">
+        Compétences : algorithmique, JS
       </p>
     </div>
 
-    <div class="certif-card">
-      <h3>Documentation Linux</h3>
-      <p>
-        <strong>Type :</strong> Documentation technique<br>
-        <strong>Public :</strong> Administrateurs systèmes<br>
-        <strong>Utilité :</strong> Approfondir mes connaissances
-        en administration Linux et sécurité système.
-      </p>
-    </div>
+  </section>
 
-  </div>
-</section>
+  <!-- PROJET PRO -->
+  <section id="projet-pro" class="objectifs-section">
+    <h2>Projet professionnel</h2>
+
+    <p>
+      Mon projet professionnel est de m’orienter vers la
+      <strong>cybersécurité</strong>, avec l’objectif de devenir
+      technicien cybersécurité ou analyste SOC junior.
+    </p>
+
+    <p>
+      Le BTS SIO m’a permis de découvrir les réseaux,
+      les systèmes Linux et les bases de la sécurité informatique.
+    </p>
+
+    <p>
+      À terme, je souhaite poursuivre vers une licence spécialisée
+      en cybersécurité et obtenir des certifications reconnues.
+    </p>
+  </section>
+
+  <!-- VEILLE -->
+  <section id="veille" class="certifs-section">
+    <h2>Veille technologique</h2>
+
+    <div class="certifs-grid">
+      <div class="certif-card">
+        <h3>ANSSI</h3>
+        <p>Bonnes pratiques et sécurité informatique.</p>
+      </div>
+      <div class="certif-card">
+        <h3>ZATAZ</h3>
+        <p>Actualité cyber et failles de sécurité.</p>
+      </div>
+      <div class="certif-card">
+        <h3>Documentation Linux</h3>
+        <p>Administration système et sécurité.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Portfolio BTS SIO – 2025</p>
+</footer>
+
+<button id="backToTop">↑</button>
+
+<script src="js.js"></script>
+</body>
+</html>
