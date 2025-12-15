@@ -734,4 +734,90 @@ footer {
 
 #backToTop:hover {
   transform: scale(1.12);
+}/* ============================= */
+/* CSS COMPLÉMENTAIRE – PARTIEL */
+/* Objectif : lisibilité, clarté,
+   professionnalisme (niveau 2,5)
+   sans surcharge visuelle */
+/* ============================= */
+
+/* Sections ajoutées */
+#projet-pro,
+#projets,
+#veille {
+  margin-top: 4rem;
+}
+
+#projet-pro p {
+  max-width: 900px;
+  margin: 0.8rem auto;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* Cartes projets BTS */
+.bts-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem auto;
+  max-width: 900px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bts-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(176, 102, 255, 0.15);
+}
+
+.bts-card h3 {
+  margin-bottom: 1rem;
+  color: #b066ff;
+}
+
+.description-bts {
+  margin-bottom: 0.6rem;
+  line-height: 1.5;
+}
+
+.debouches-bts {
+  margin-top: 0.8rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-style: italic;
+}
+
+/* Veille technologique */
+.certifs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 2rem auto 0;
+}
+
+.certif-card {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 10px;
+  padding: 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.certif-card h3 {
+  margin-bottom: 0.6rem;
+  color: #b066ff;
+}
+
+.certif-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Responsive oral-friendly */
+@media (max-width: 600px) {
+  .bts-card,
+  .certif-card {
+    padding: 1rem;
+  }
 }
