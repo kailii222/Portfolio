@@ -1,198 +1,367 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <title>Portfolio – BTS SIO</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kaili'i Lucchini-Pierry | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
 
-<div id="progress-bar"></div>
-<canvas id="matrix-overlay"></canvas>
-
-<header>
-  <div class="header-inner">
-    <div class="logo glitch-logo">Portfolio BTS SIO</div>
-    <nav class="nav">
-      <a href="#profil">Profil</a>
-      <a href="#parcours">Parcours</a>
-      <a href="#projets">Projets</a>
-      <a href="#projet-pro">Projet pro</a>
-      <a href="#veille">Veille</a>
-    </nav>
+  <div class="terminal">
+    <div class="terminal-header">
+      <span class="dot red"></span>
+      <span class="dot yellow"></span>
+      <span class="dot green"></span>
+      <span class="terminal-title">Terminal</span>
+    </div>
+    <div class="terminal-body">
+      <p>&gt; Initialisation du portfolio...</p>
+      <p>&gt; Bienvenue a vous !!</p>
+      <p>&gt; Mode cybersécurité : ACTIVÉ</p>
+      <p class="terminal-blink">_</p>
+    </div>
   </div>
-</header>
+  
+  <div id="progress-bar"></div>
 
-<main>
+  <canvas id="matrix-overlay" aria-hidden="true"></canvas>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-text">
-      <h1 id="typed-name">Kaili'i Lucchini-Pierry</h1>
-      <h2>BTS SIO – Solutions informatiques</h2>
-      <p>
-        Étudiant en BTS SIO, passionné par l’informatique,
-        le développement web et la cybersécurité.
-      </p>
-    </div>
+  <section class="signature-container">
+    <svg
+      class="signature-animated"
+      viewBox="0 0 400 200"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M60 170 L120 40 L180 120 L240 40 L300 160 L100 200"
+        fill="none"
+        stroke="#a259ff"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      ></path>
+    </svg>
   </section>
 
-  <!-- PROFIL -->
-  <section id="profil" class="profil-section">
-    <h2>Profil</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Développement</h3>
-        <p>HTML, CSS, JavaScript</p>
-      </div>
-      <div class="card">
-        <h3>Réseaux</h3>
-        <p>Bases réseau, Linux</p>
-      </div>
-      <div class="card">
-        <h3>Qualités</h3>
-        <p>Autonomie, rigueur, motivation</p>
-      </div>
+  <header>
+    <div class="header-inner">
+      <img src="images/klp-logo.png" alt="Logo KLP" class="logo glitch-logo" />
+      <nav class="nav">
+        <a href="#">Accueil</a>
+        <a href="#profil">Profil</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#experiences">Expériences</a> <a href="#bts">Mon BTS</a>
+        <a href="#skills">Compétences</a>
+        <a href="#lab">Projets</a>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <!-- PARCOURS -->
-  <section id="parcours" class="timeline-section">
-    <h2>Parcours & expériences</h2>
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-text">
+        <h1 id="typed-name">Kaili’i Lucchini-Pierry</h1>
+        <h2>Étudiant en <span class="highlight">BTS SIO</span></h2>
+        <p>Passionné par la cybersécurité, le graphisme et la création web.
+          J’aime apprendre, créer et expérimenter de nouvelles idées tech.</p>
+      </div>
 
-    <div class="timeline-container">
+      <div class="memoji-container" aria-hidden="false">
+        <div class="glow"></div>
+        <img src="images/memoji.png" alt="Memoji Kaili'i" class="memoji" />
+      </div>
+    </section>
 
-      <div class="timeline-item">
-        <div class="timeline-date"><span>2024 – 2025</span></div>
-        <div class="timeline-icon">🎓</div>
-        <div class="timeline-content">
-          <h3>BTS SIO</h3>
-          <h4>Lycée Saint-Bénigne</h4>
-          <ul class="timeline-desc">
-            <li>Réseaux et systèmes</li>
-            <li>Développement web</li>
-            <li>Initiation cybersécurité</li>
-          </ul>
+    <section id="profil" class="profil-section">
+      <h2>Profil</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+          <h3>LinkedIn</h3>
+          <a href="https://www.linkedin.com/in/kaili-i-lucchini-pierry-a22919384/" target="_blank" rel="noreferrer noopener">Voir le profil</a>
+        </div>
+
+        <div class="card">
+          <img src="https://cdn-icons-png.flaticon.com/512/337/337946.png" alt="CV">
+          <h3>Mon CV</h3>
+          <a href="document/cv.pdf" download="Kaili'i-Lucchini-Pierry-CV.pdf" target="_blank" rel="noreferrer noopener">Télécharger</a>
+        </div>
+
+        <div class="card">
+          <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email">
+          <h3>Email</h3>
+          <p><a href="mailto:kailiip2702@hotmail.com">kailiip2702@hotmail.com</a></p>
         </div>
       </div>
+    </section>
 
-      <div class="timeline-item">
-        <div class="timeline-date"><span>2024</span></div>
-        <div class="timeline-icon">🧑‍💻</div>
-        <div class="timeline-content">
-          <h3>Stage informatique</h3>
-          <h4>Entreprise (support technique)</h4>
-          <ul class="timeline-desc">
-            <li>Aide aux utilisateurs</li>
-            <li>Maintenance de postes</li>
-            <li>Découverte du milieu pro</li>
-          </ul>
+    <section id="parcours" class="timeline-section"> <h2>Parcours Scolaire</h2>
+      <p class="section-subtitle">Mon cursus et mes formations principales.</p>
+      
+      <div class="timeline-container">
+        
+        <div class="timeline-item">
+          <div class="timeline-date">
+            <span>2025 - 2026</span>
+          </div>
+          <div class="timeline-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+              <path d="M12 3L1 9L12 15L23 9L12 3ZM5 10.18V13.82L12 17.15L19 13.82V10.18L12 13.51L5 10.18ZM12 19.14L3 13.97V16.5C3 16.89 3.26 17.24 3.64 17.39L12 21L20.36 17.39C20.74 17.24 21 16.89 21 16.5V13.97L12 19.14Z"/>
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <h3>BTS SIO</h3>
+            <h4>Services Informatiques aux Organisations</h4>
+            <p>Lycée Saint-Bénigne, Dijon</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">
+            <span>2023 - 2025</span>
+          </div>
+          <div class="timeline-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+              <path d="M12 3L1 9L12 15L23 9L12 3ZM5 10.18V13.82L12 17.15L19 13.82V10.18L12 13.51L5 10.18ZM12 19.14L3 13.97V16.5C3 16.89 3.26 17.24 3.64 17.39L12 21L20.36 17.39C20.74 17.24 21 16.89 21 16.5V13.97L12 19.14Z"/>
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <h3>Baccalauréat Professionnel SN</h3>
+            <h4>Systèmes Numérique</h4>
+            <p>Lycée professionnel Saint-Bénigne, Pontarlier</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="experiences" class="timeline-section">
+      <h2>Expériences Professionnelles</h2>
+      <p class="section-subtitle">Mes stages et emplois clés.</p>
+      
+      <div class="timeline-container">
+        
+        <div class="timeline-item">
+          <div class="timeline-date">
+            <span>Déc 2024 - Jan 2025</span>
+          </div>
+          <div class="timeline-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+              <path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zM10 4h4v2h-4V4zM4 19V8h16l.01 11H4z"/>
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <h3>Stagiaire</h3>
+            <h4>Félix Hauri, Saint-Croix, Suisse</h4>
+            <ul class="timeline-desc">
+              <li>Observation et assistance sur le terrain lors d'interventions.</li>
+              <li>Mise en place d'arborescence.</li>
+              <li>Initiation à Linux, Debian.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">
+            <span>2024 - 1 Mois</span>
+          </div>
+          <div class="timeline-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+              <path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zM10 4h4v2h-4V4zM4 19V8h16l.01 11H4z"/>
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <h3>Stagiaire</h3>
+            <h4>Mmicro, Valdahon</h4>
+            <ul class="timeline-desc">
+              <li>Installation, configuration et maintenance de postes.</li>
+              <li>Participation au câblage réseau et mise en place d'équipements.</li>
+              <li>Diagnostic et résolution de pannes matérielles/logicielles.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">
+            <span>Mai 2022 - Août 2022</span>
+          </div>
+          <div class="timeline-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+              <path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zM10 4h4v2h-4V4zM4 19V8h16l.01 11H4z"/>
+            </svg>
+          </div>
+          <div class="timeline-content">
+            <h3>Equipier</h3>
+            <h4>Mcdonald's, Pontarlier</h4>
+            <ul class="timeline-desc">
+              <li>Travail en équipe pour assurer rapidité et qualité du service.</li>
+              <li>Respect strict des règles d'hygiène (HACCP).</li>
+              <li>Entretien et nettoyage du poste de travail.</li>
+              <li>Préparation et assemblage des produits.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <section id="bts" class="bts-section">
+      <div class="bts-info">
+        <h3>Mon BTS</h3>
+        <h2>Qu’est-ce que le BTS <span class="highlight">SIO</span> ?</h2>
+        <p>Le BTS SIO (Services Informatiques aux Organisations) est un diplôme Bac+2
+          formant des techniciens aux métiers de l'administration réseau (SISR)
+          ou du développement logiciel (SLAM).</p>
+      </div>
+
+      <div class="bts-container">
+        
+        <div class="bts-card">
+          <img src="images/bts-sio.png" alt="Option SLAM" />
+          <h3>Option SLAM</h3>
+          <h4>Solutions Logicielles et Applications Métiers</h4>
+          
+          <p class="description-bts">
+            Formation axée sur le <strong>développement d'applications</strong> et la <strong>programmation</strong>.
+            On y apprend à concevoir, développer, tester et déployer des solutions
+            logicielles, ainsi qu'à gérer des bases de données.
+          </p>
+          
+          <div class="tools-list">
+            <h5>Principaux outils & langages</h5>
+            <ul>
+              <li><strong>Langages :</strong> HTML, CSS, JS, PHP, Python, Java, C#</li>
+              <li><strong>Bases de données :</strong> MySQL, MariaDB</li>
+              <li><strong>Gestion de versions :</strong> Git / GitHub / GitLab</li>
+              <li><strong>Outils :</strong> VS Code, Figma</li>
+            </ul>
+          </div>
+          
+          <div class="debouches-bts">
+            <strong>Débouchés :</strong> Développeur web, Analyste-programmeur, Développeur d'applications.
+          </div>
+        </div>
+
+        <div class="bts-card">
+          <img src="images/slam-sisr.png" alt="Option SISR" />
+          <h3>Option SISR</h3>
+          <h4>Solutions d'Infrastructure, Systèmes et Réseaux</h4>
+
+          <p class="description-bts">
+            Formation centrée sur l'<strong>administration des systèmes et réseaux</strong>.
+            On y apprend à gérer, maintenir et sécuriser les infrastructures,
+            à déployer des services et à optimiser la performance du réseau.
+          </p>
+
+          <div class="tools-list">
+            <h5>Principaux outils & technologies</h5>
+            <ul>
+              <li><strong>Systèmes :</strong> Windows Server, Linux (Debian, Ubuntu)</li>
+              <li><strong>Virtualisation :</strong> HyperV, VirtualBox</li>
+              <li><strong>Réseaux & Sécurité :</strong> Wireshark, pfSense, OpenVPN</li>
+              <li><strong>Services :</strong> Active Directory, DHCP, DNS, Apache,</li>
+              
+            </ul>
+          </div>
+          
+          <div class="debouches-bts">
+            <strong>Débouchés :</strong> Administrateur systèmes et réseaux, Technicien support, Technicien réseau.
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+      <h2>Compétences & Outils</h2>
+      <div class="skills-grid">
+        <div class="skill">HTML / CSS / JS 🌐</div>
+        <div class="skill">Python 🐍</div>
+        <div class="skill">ssh 🔒</div>
+        <div class="skill">Réseaux & Systèmes ⚙️</div>
+        <div class="skill">Figma/Canva 🖌️</div>
+        <div class="skill">Gestion de projets 📱</div>
+      </div>
+    </section>
+        <section id="certifs" class="certifs-section">
+      <h2>Certifications</h2>
+
+      <div class="certifs-grid">
+        <div class="certif-card">
+          <h3>SecNumAcadémie – ANSSI</h3>
+          <p>Formation officielle en cybersécurité : sécurité réseau, protection des données, hygiène informatique.</p>
+        </div>
+
+        <div class="certif-card">
+          <h3>PIX</h3>
+          <p>Compétences numériques : cybersécurité, programmation, culture numérique.</p>
+        </div>
+
+        <div class="certif-card">
+          <h3>HACCP – Hygiène Alimentaire</h3>
+          <p>Certificat acquis lors de l'expérience au McDonald's.</p>
         </div>
       </div>
+    </section>
 
-      <div class="timeline-item">
-        <div class="timeline-date"><span>2024</span></div>
-        <div class="timeline-icon">🍔</div>
-        <div class="timeline-content">
-          <h3>Employé polyvalent</h3>
-          <h4>McDonald's</h4>
-          <ul class="timeline-desc">
-            <li>Travail en équipe</li>
-            <li>Respect des consignes</li>
-            <li>Gestion du stress</li>
-          </ul>
-        </div>
-      </div>
 
-    </div>
-  </section>
+    <section id="lab" class="lab-section">
+      <h2>Projets & Réalisations</h2>
+      <ul>
+        <li>Création d’un site web de présentation personnel (ce portfolio)</li>
+        <li>Développement de publicités pour la marque <strong>Directy9</strong></li>
+        <li>Participation à projets de cybersécurité et d’administration réseau</li>
+        <li>Concepts de webtoons et animations IA</li>
+        <li>
+      <a href="Minijeu/index.html" class="btn-projet" target="_blank"></a>
+        🚗 Mini-Jeu de Voiture — Jouer
+      </a>
+     </li>
+    
+      </ul>
+    </section>
+      </main>
+  <section id="objectifs" class="objectifs-section">
+      <h2>Mes Objectifs après le BTS</h2>
+      <p>Je souhaite poursuivre dans le domaine de l’informatique et de la cybersécurité à travers :</p>
 
-  <!-- PROJETS -->
-  <section id="projets" class="lab-section">
-    <h2>Projets technologiques</h2>
+      <ul class="objectifs-list">
+        <li>🎓 Obtenir une <strong>Licence Informatique</strong> spécialisée en cybersécurité</li>
+        <li>🛡️ Devenir <strong>Technicien Cybersécurité</strong> ou Analyste SOC niveau 1</li>
+        <li>💼 Trouver une alternance dans la sécurité réseau ou l’administration système</li>
+        <li>📚 Passer des certifications techniques : Sec+, CCNA, CEH (long terme)</li>
+      </ul>
+    </section>
+  <footer id="contact">
+    <p>© 2025 — Kaili'i Lucchini-Pierry</p>
+    <p>Contact : <a href="mailto:kailiip2702@hotmail.com">kailiip2702@hotmail.com</a></p>
+  </footer>
 
-    <div class="bts-card">
-      <h3>Portfolio personnel</h3>
-      <p class="description-bts">
-        <strong>Contexte :</strong> projet personnel pour les oraux et candidatures.
-      </p>
-      <p class="description-bts">
-        <strong>Objectif :</strong> présenter mon parcours et mes compétences.
-      </p>
-      <p class="description-bts">
-        <strong>Rôle :</strong> conception complète du site.
-      </p>
-      <p class="debouches-bts">
-        Compétences : HTML, CSS, JavaScript, autonomie
-      </p>
-    </div>
+  <p id="signature" style="text-align:center; margin:18px 0; cursor:pointer; z-index:2000;">KLP</p>
 
-    <div class="bts-card">
-      <h3>Mini-jeu JavaScript</h3>
-      <p class="description-bts">
-        <strong>Objectif :</strong> apprendre la logique JS.
-      </p>
-      <p class="description-bts">
-        <strong>Réalisation :</strong> événements, conditions, affichage dynamique.
-      </p>
-      <p class="debouches-bts">
-        Compétences : algorithmique, JS
-      </p>
-    </div>
+  <button class="replay-btn" onclick="replaySignature()">↻ Rejouer la signature</button>
 
-  </section>
+  <!-- ⭐ Bouton Retour en haut -->
+  <button id="backToTop">▲</button>
 
-  <!-- PROJET PRO -->
-  <section id="projet-pro" class="objectifs-section">
-    <h2>Projet professionnel</h2>
+  <script src="js.js" defer></script>
+</body>
+</html>
+  </main>
 
-    <p>
-      Mon projet professionnel est de m’orienter vers la
-      <strong>cybersécurité</strong>, avec l’objectif de devenir
-      technicien cybersécurité ou analyste SOC junior.
-    </p>
+  <footer id="contact">
+    <p>© 2025 — Kaili'i Lucchini-Pierry</p>
+    <p>Contact : <a href="mailto:kailiip2702@hotmail.com">kailiip2702@hotmail.com</a></p>
+  </footer>
 
-    <p>
-      Le BTS SIO m’a permis de découvrir les réseaux,
-      les systèmes Linux et les bases de la sécurité informatique.
-    </p>
+  <p id="signature" style="text-align:center; margin:18px 0; cursor:pointer; z-index:2000;">KLP</p>
 
-    <p>
-      À terme, je souhaite poursuivre vers une licence spécialisée
-      en cybersécurité et obtenir des certifications reconnues.
-    </p>
-  </section>
+  <button class="replay-btn" onclick="replaySignature()">↻ Rejouer la signature</button>
 
-  <!-- VEILLE -->
-  <section id="veille" class="certifs-section">
-    <h2>Veille technologique</h2>
-
-    <div class="certifs-grid">
-      <div class="certif-card">
-        <h3>ANSSI</h3>
-        <p>Bonnes pratiques et sécurité informatique.</p>
-      </div>
-      <div class="certif-card">
-        <h3>ZATAZ</h3>
-        <p>Actualité cyber et failles de sécurité.</p>
-      </div>
-      <div class="certif-card">
-        <h3>Documentation Linux</h3>
-        <p>Administration système et sécurité.</p>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <p>Portfolio BTS SIO – 2025</p>
-</footer>
-
-<button id="backToTop">↑</button>
-
-<script src="js.js"></script>
+  <script src="js.js" defer></script>
+  <div style="text-align:center; margin:40px 0;">
+    
+</div>
 </body>
 </html>
