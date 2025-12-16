@@ -81,58 +81,6 @@ body {
   to { opacity: 0 }
 }
 
-/* =============================== */
-/*           SIGNATURE FX          */
-/* =============================== */
-.signature-container {
-  position: fixed;
-  inset: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  background: linear-gradient(180deg, rgba(10,2,20,0.95), rgba(6,1,12,0.95));
-  animation: fadeInBg 1.5s ease-in-out forwards;
-  z-index: 1000;
-  transition: opacity .6s ease, visibility .6s ease;
-}
-
-.signature-container.hidden {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-
-.signature-animated {
-  width: 300px;
-  height: auto;
-  filter: drop-shadow(0 0 12px var(--accent));
-}
-
-.signature-animated path {
-  stroke: var(--accent);
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  fill: none;
-  stroke-dasharray: 1000;
-  stroke-dashoffset: 1000;
-  animation: drawSignature 3s ease forwards, glow 1s 3s ease-in-out forwards;
-}
-
-@keyframes fadeInBg {
-  from { opacity: 0 }
-  to { opacity: 1 }
-}
-
-@keyframes drawSignature {
-  to { stroke-dashoffset: 0 }
-}
-
-@keyframes glow {
-  from { filter: drop-shadow(0 0 0px var(--accent)) }
-  to { filter: drop-shadow(0 0 15px var(--accent)) }
-}
-
 /* FONDU */
 .fade-out {
   animation: fadeOut 1s ease forwards;
