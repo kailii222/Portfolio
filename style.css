@@ -714,3 +714,53 @@ footer {
   border-radius: 12px;
   border: 1px solid rgba(162,89,255,0.1);
 }
+/* ===== VEILLE INFORMATIQUE ===== */
+#veille {
+  margin-top: 50px;
+}
+
+#veille h2 {
+  color: white;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.veille-bloc {
+  background-color: #f8fafc;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  background: rgba(27,11,51,0.6);
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(162,89,255,0.18);
+  box-shadow: 0 0 18px rgba(162,89,255,0.06);
+  transition: 0.2s;
+}
+
+.veille-bloc h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.veille-bloc p,
+.veille-bloc li {
+  color: white;
+  line-height: 1.6;
+}
+
+.veille-bloc ul {
+  padding-left: 20px;
+}
+
+.question-veille {
+  font-weight: bold;
+  color: #0f172a;
+  margin-top: 15px;
+}
+
+.reponse-veille {
+  margin-top: 10px;
+  color: #334155;
+}
